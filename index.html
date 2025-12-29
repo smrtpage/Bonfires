@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="./imgs/BonfiresLogo.png" />
+    <title>Bonfires</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <nav class="navbar" id="navbar">
+      <a class="logo" href="#"
+        ><img src="./imgs/BonfiresLogo.png" alt="Logo"
+      /></a>
+      <ul class="nav-links">
+        <input type="checkbox" id="checkbox_toggle" />
+        <label for="checkbox_toggle" class="hamburger"
+          ><span class="hamburger-line"></span
+        ></label>
+        <div class="menu_wrapper">
+          <ul class="menu">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+            <li><button class="login_btn" href="#">Login</button></li>
+          </ul>
+        </div>
+      </ul>
+    </nav>
+    <!-- /Header -->
+
+    <!-- Main -->
+    <section class="main" id="main">
+      <div class="main_content">
+        <div class="main_text_content">
+          <h2>An <span class="auto-type">Useful</span> App</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium
+            dolorem excepturi voluptatibus. Commodi, distinctio quaerat.
+          </p>
+          <a href="#about" class="main_btn">Read More</a>
+        </div>
+        <div class="main_img_content">
+          <img class="phone_img" src="./imgs/phone.svg" alt="phone" />
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="about_content">
+        <div class="about_img_content">
+          <img class="phone_about_img" src="./imgs/phone-2.svg" alt="phone" />
+        </div>
+        <div class="about_text_content">
+          <h2>About <span>Bonfires</span></h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo,
+            reprehenderit maxime. Earum culpa quos non itaque nisi magni sequi
+            praesentium ducimus deleniti eos! Quibusdam accusantium amet,
+            aspernatur placeat quas labore soluta hic, ratione voluptatum
+            molestias corrupti nulla deleniti alias sed officia laboriosam
+            dolore eaque temporibus quod sunt commodi asperiores explicabo!
+          </p>
+        </div>
+      </div>
+    </section>
+    <h1 class="features_heading">Features</h1>
+    <section class="features" id="features">
+      <div class="column">
+        <div class="feature_el">
+          <img src="./imgs/instant-support.svg" alt="support" />
+          <h2>Instant Support</h2>
+          <p>
+            Lorem ipsum dolor sit amet, <br />
+            consectetur adipiscing elit. <br />
+            Integer purus enim.
+          </p>
+        </div>
+        <div class="feature_el">
+          <img src="./imgs/meet-new-friends.svg" alt="support" />
+          <h2>Meet New Friends</h2>
+          <p>
+            Lorem ipsum dolor sit amet, <br />
+            consectetur adipiscing elit. <br />
+            Integer purus enim.
+          </p>
+        </div>
+      </div>
+      <div class="column">
+        <img class="feature_phone" src="./imgs/phone-3.svg" alt="phone" />
+      </div>
+      <div class="column">
+        <div class="feature_el">
+          <img src="./imgs/detailed-analytics.svg" alt="support" />
+          <h2>Detailed Analytics</h2>
+          <p>
+            Lorem ipsum dolor sit amet, <br />
+            consectetur adipiscing elit. <br />
+            Integer purus enim.
+          </p>
+        </div>
+        <div class="feature_el">
+          <img src="./imgs/customizable-options.svg" alt="support" />
+          <h2>Customizable options</h2>
+          <p>
+            Lorem ipsum dolor sit amet, <br />
+            consectetur adipiscing elit. <br />
+            Integer purus enim.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <a href="#navbar" id="back_top_btn">
+      <i class="fa-solid fa-arrow-up" style="color: #ffffff"></i>
+    </a>
+    <!-- /Main -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script
+      src="https://kit.fontawesome.com/0dc4bd60ac.js"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      var typed = new Typed(".auto-type", {
+        strings: ["Easy", "Fire"],
+        typeSpeed: 150,
+        backSpeed: 150,
+        loop: true,
+      });
+
+      const backtop_btn = document.getElementById("back_top_btn");
+
+      const activeEl = function () {
+        if (window.scrollY > 100) {
+          backtop_btn.classList.add("active");
+        } else {
+          backtop_btn.classList.remove("active");
+        }
+      };
+
+      window.addEventListener("scroll", activeEl);
+    </script>
+  </body>
+</html>
